@@ -46,8 +46,8 @@ description: "Task list template for feature implementation"
 **Purpose**: Project initialization and basic structure
 
 - [ ] T001 Create project structure per implementation plan
-- [ ] T002 Initialize [language] project with [framework] dependencies
-- [ ] T003 [P] Configure linting and formatting tools
+- [ ] T002 Initialize TypeScript project with React and Express.js dependencies
+- [ ] T003 [P] Configure linting (ESLint) and formatting (Prettier) tools
 
 ---
 

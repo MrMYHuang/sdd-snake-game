@@ -31,7 +31,9 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] All features must follow the TDD workflow as defined in the constitution
+- [ ] Implementation must use TypeScript with React for frontend and Express.js/NestJS for backend
+- [ ] All components must be testable with Jest and React Testing Library
 
 ## Project Structure
 
