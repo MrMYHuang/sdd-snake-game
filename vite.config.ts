@@ -9,5 +9,6 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
-  }
+  },
+  base: '/sdd-snake-game/', // This ensures proper relative path handling for subpaths
 });
